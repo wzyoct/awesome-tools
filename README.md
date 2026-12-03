@@ -172,6 +172,8 @@
   - GitHub：https://github.com/mattpocock/skills
 - **document-format-skills（公文格式助手）** — 面向 Claude Code、Codex、OpenCode 的中文 Word 文档格式处理 Skill，可诊断排版问题、清理标点和空格、套用公文/论文/法律文书预设，并从文本或 Markdown 生成规范 DOCX
   - GitHub：https://github.com/KaguraNanaga/document-format-skills
+- **dyz-gongwen-skills（公文写作 Skills）** — 面向机关、学校及企事业单位的公文写作技能套件，包含 17 个核心 Skills 和 5 个行业包，覆盖公文起草、综合材料、讲话稿、润色、核稿及 GB/T 9704-2012 排版，并提供 13 类机检规则；支持 Codex、Claude Code、Cursor 等 Agent 工具、网页大模型提示词及政务内网本地离线工具箱。采用 PolyForm Noncommercial 1.0.0 许可证，个人及非商业用途免费，商业使用需授权
+  - GitHub：https://github.com/duyunzhoudyz/dyz-gongwen-skills
 - **UI/UX Pro Max** — 面向 Claude Code、Codex 等 AI 编码工具的设计 Skill，提供设计系统、配色、字体、UX 和多种技术栈的建议；采用 MIT 许可证
   - GitHub：https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
   - 配套提示词：[简洁设计与开发原则](提示词清单.md#简洁设计与开发原则)
