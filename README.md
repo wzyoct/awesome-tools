@@ -24,6 +24,11 @@
 
 ## 压缩/解压
 
+- **7-Zip** — 免费开源的高压缩率文件压缩/解压工具，支持创建和解压 7z、XZ、BZIP2、GZIP、TAR、ZIP、WIM 等格式，并可解压 RAR、ISO 等多种格式；支持 AES-256 加密、Windows 右键菜单和命令行。Windows 提供 x64/x86/ARM64 安装包，Linux/macOS 提供命令行版本；代码以 LGPL 为主，部分采用 BSD-2-Clause/BSD-3-Clause，RAR 解压相关代码受 unRAR 许可限制
+  - 官网：https://www.7-zip.org/
+  - 下载：https://www.7-zip.org/download.html
+  - GitHub：⭐ 4.7k（2026-12-07）https://github.com/ip7z/7zip
+
 - **NanaZip** — 7-Zip 的现代化开源分支，支持 Windows 新特性
   - 官网：https://nanazip.org/
 
