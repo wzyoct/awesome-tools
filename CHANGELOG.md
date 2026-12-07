@@ -1,5 +1,9 @@
 # 更新日志
 
+## 2026-12-07：收录 7-Zip
+
+- 在“压缩/解压”分类新增 7-Zip，记录其格式支持、AES-256 加密、跨平台命令行版本、许可证注意事项及 GitHub 星标数。
+
 ## 2026-12-04：收录 dyz-gongwen-skills
 
 - 在“AI 工具”分类收录 dyz-gongwen-skills，介绍其 22 个公文写作 Skills、行业包、机检与排版能力、Agent/网页提示词/离线工具箱支持，并注明 PolyForm Noncommercial 1.0.0 的商业使用授权限制。
