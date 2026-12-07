@@ -101,6 +101,11 @@
 - **火绒安全** — Windows 杀毒软件
   - 官网：https://www.huorong.cn/
 
+
+- **Malware-Patch（软件屏蔽器）** — 开源 Windows UAC 权限控制工具，通过程序数字签名阻止指定软件获得管理员授权，无需后台常驻运行；支持图形界面和命令行，可允许或屏蔽单个程序及全部受支持程序。仅支持具有数字签名的程序；需要 .NET Framework 4.7.2，官方列出的系统为 Windows 7/8.1/10，采用 MIT 许可证
+  - GitHub：⭐ 5.7k（2026-12-07）https://github.com/the1812/Malware-Patch
+  - 下载：https://github.com/the1812/Malware-Patch/releases/latest
+
 ## 游戏
 
 - **Steam** — PC 游戏购买、下载、管理与社区平台
