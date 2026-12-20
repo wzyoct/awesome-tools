@@ -127,6 +127,8 @@
 
 ## Android 工具
 
+- **Help Root** — 面向 Android 自有设备的临时 Root 工具，无需解锁 Bootloader，支持 KernelSU / SukiSU 管理器；据项目说明，重启后临时 Root 失效。兼容性取决于机型、内核及安全补丁版本；仓库仅提供项目介绍及下载指引，不公开应用源码，未查到明确的软件许可证。预编译应用具有高权限及稳定性风险，使用前应核实来源并备份数据
+  - GitHub：⭐ 暂未核实（2026-12-20）https://github.com/80290457/helproot
 - **Magisk** — Android 开源 root 方案，systemless 模式不破坏 OTA 更新，通过模块扩展系统功能，支持 Android 6.0+
   - GitHub：https://github.com/topjohnwu/Magisk
 - **LSPosed** — 基于 Magisk 的 Xposed 框架延续，API 完全兼容原版 Xposed，通过模块修改系统和应用行为，支持 Android 8.1~14（⚠️ 最近一个正式版 v1.9.2 发布于 2023 年 10 月，使用前请核实兼容性）
